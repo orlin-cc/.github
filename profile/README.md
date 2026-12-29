@@ -16,4 +16,4 @@ Marqel owns the commerce decisions. Orlin handles the underlying AI tasks.
 
 Orlin currently serves Marqel exclusively. The implementation is private and there is no public API sign-up.
 
-[Orlin website](https://orlin-cc.pages.dev/) · [Marqel](https://marqel.shop/) · [cao@marqel.shop](mailto:cao@marqel.shop)
+[Orlin website](https://orlin-cc.pages.dev/) · [Marqel](https://marqel.shop/) · [cao@orlin.cc](mailto:cao@orlin.cc)
