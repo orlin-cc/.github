@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/orlin-cc/.github/main/profile/orlin.png" width="72" alt="Orlin">
+
 # Orlin Capability Cloud
 
 Orlin is the internal AI platform for [Marqel](https://marqel.shop), a cross-border commerce product. Both products are developed by the same company in Beijing.
